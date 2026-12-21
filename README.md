@@ -78,5 +78,7 @@ Firmware & Docs: Prepared the complete ESP32 code, PDF documentation, and GitHub
 Submission Check: Completed the abstract, journal, links, and visual checks to finalize the repo for Fabricate.
 
 
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/a2b49884-07fc-48e8-b34a-7cae26ce7604" />
+
 
 

@@ -47,36 +47,35 @@ and TFT emotion updates
 <img width="1455" height="1081" alt="Hexapod Robot V1 2 Technical Sketch" src="https://github.com/user-attachments/assets/81b877dc-9f9c-46d5-9c6d-730148f89b70" />
  my journey for this project 
 
- Hexapod Pet — 5-Day Build & Planning Journal
+Hexapod Pet — 5-Day Build & Planning Journal
 Day 1 — Finding the Platform (Hack Club & Fabricate)
-Pehle se hi mujhe hexapod robots bahut achhe lagte the, lekin sirf ek normal walking bot banana enough nahi lag raha tha. Mujhe ek aisa platform chahiye tha jahan real hardware fabrication, electronics, aur honest documentation ko value mile. Hack Club aur Fabricate explore karke clear hua ki yahan sirf parts jodne ke bajay apna proper companion concept build aur document kar sakte hain.
+I have always loved hexapod robots, but building just another ordinary walking bot didn't feel ambitious enough. I wanted a platform where real hardware fabrication, electronics, and honest documentation actually mattered. Exploring Hack Club and Fabricate made it clear that instead of simply snapping parts together, I could build and document a proper companion concept.
 
 Day 2 — Project Research & Concept Selection
-Platform lock karne ke baad Hexapod Pet par deep research kiya: 6 legs, 18-DOF motion (MG90 servos), lightweight eSUN PLA-LW Black 3D-printed body, aur dual PCA9685 servo driver shields (0x40 & 0x41). Idea ye tha ki ye sirf children aur elderly logon ke saath chalne wala bot na rahe, balki daily routine aur companionship mein kaam aaye.
+Once the platform was locked in, I did deep research on Hexapod Pet: six legs, 18-DOF motion (MG90 servos), a lightweight eSUN PLA-LW Black 3D-printed chassis, and dual PCA9685 servo driver shields (0x40 and 0x41). The goal was to make it more than a novelty walker for children and elderly users—something that could genuinely support daily routines and companionship.
 
 Day 3 — Modifications & Feature Upgrades
-Normal robot design ko upgrade karke isme apni actual problem-solving add ki:
+I upgraded the baseline robot design with my own practical additions:
 
-ESP32 Web Dashboard: Movement, moods, aur routines ko phone/browser se control karne ka plan.
+ESP32 Web Dashboard: Control movement, moods, and routines straight from a phone or browser.
 
-Alarm & Task Routine System: Scheduled time par TFT screen par 10s task/time alert, 5s buzzer sound, aur timer khatam hote hi dobara buzzer + next task transition.
+Alarm & Task Routine System: Display the next task and time on the TFT for 10s with a 5s buzzer alert at scheduled times, then sound the buzzer again at timeout and advance to the next task.
 
-Hardware Additions: 2× High Current Active Alarm Buzzer Driver Modules (GPIO 25 & GPIO 26) logic aur power rail mein integrate kiye.
+Hardware Additions: Integrated 2× High Current Active Alarm Buzzer Driver Modules (GPIO 25 and GPIO 26) into the logic and power rail plan.
 
-Future Roadmap: Camera module (live view ke liye) aur GPS tracker (location awareness ke liye) future versions ke liye scope kiye.
+Future Roadmap: Scoped a camera module (for live view) and a GPS tracker (for location awareness) for upcoming revisions.
 
 Day 4 — BOM Finalization & Sourcing
-Saare electronics, power rails, tools, aur 3D printing filament ka clean Bill of Materials banaya aur verify kiya. Buzzer modules add karne ke baad total BOM ₹18,299 par finalize hua, saath mein power rail safety aur buck-converter distribution notes clear kiye.
+I put together and verified a clean Bill of Materials covering electronics, power rails, tools, and 3D-printing filament. With the buzzer modules added, the estimated BOM came to ₹18,299, alongside notes on power rail safety and buck-converter distribution.
 
 Day 5 — Diagrams, Code & Submission Finalization
-Final din mein poora package pack kiya:
+On the final day, I pulled the whole package together:
 
-Power/Wiring Diagram & Schematic: Dono mein dual buzzers aur pinouts align kiye.
+Power/Wiring Diagram & Schematic: Aligned dual buzzers and pinouts across both visuals.
 
-Firmware & Docs: Complete ESP32 code, PDF documentation, aur GitHub open-source licensing structure (code, hardware, docs) ready kiya.
+Firmware & Docs: Prepared the complete ESP32 code, PDF documentation, and GitHub open-source licensing layout for code, hardware, and docs.
 
-Submission Check: Abstract, journal, links, aur visual checks complete karke Fabricate upload ke liye final kiya.
-
+Submission Check: Completed the abstract, journal, links, and visual checks to finalize the repo for Fabricate.
 
 
 
